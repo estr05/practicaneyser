@@ -23,7 +23,15 @@
             <!-- place navbar here -->
         </header>
         <main>
-            <h1>Bien venido a la pagina de ney</h1>
+            <div class="card">
+                <img class="card-img-top" src="holder.js/100x180/" alt="Title" />
+                <div class="card-body">
+                    <h4 class="card-title">BIENVENIDOS A MI PAGINA </h4>
+                    <p class="card-text">Autor: Neyser Estrada</p>
+                    <p class="card-text">Email: estradaperezneyser@gmail.com</p>
+                </div>
+            </div>
+            
         </main>
         <footer>
             <!-- place footer here -->
